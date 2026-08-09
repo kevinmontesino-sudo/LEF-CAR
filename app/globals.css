@@ -77,6 +77,125 @@ html {
   }
 }
 
+/* ── LOADER DE PÁGINA: fondo oscuro, logo chico centrado, brillo de izq a der ── */
+.lefcar-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: #060607;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.45s ease;
+  pointer-events: all;
+}
+
+.lefcar-loader__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+}
+
+.lefcar-loader__logo {
+  position: relative;
+  display: inline-block;
+  line-height: 0;
+}
+
+.lefcar-loader__logo img {
+  height: 26px;
+  width: auto;
+  display: block;
+  /* respiración suave: se apaga y se prende de forma fluida */
+  animation: loader-breathe 1.6s ease-in-out infinite;
+}
+
+/* Destello que recorre el logo de izquierda a derecha, en loop */
+.lefcar-loader__logo::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    100deg,
+    transparent 32%,
+    rgba(255, 255, 255, 0.95) 48%,
+    rgba(255, 190, 198, 0.85) 52%,
+    transparent 68%
+  );
+  background-size: 240% 100%;
+  -webkit-mask-image: url('/logo/lef-car-mark-white.png');
+  mask-image: url('/logo/lef-car-mark-white.png');
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  animation: loader-sweep 1.4s ease-in-out infinite;
+}
+
+/* Barrita de progreso finita en rojo de marca */
+.lefcar-loader__bar {
+  width: 120px;
+  height: 2px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.08);
+  position: relative;
+  overflow: hidden;
+}
+
+.lefcar-loader__bar::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 40%;
+  border-radius: 2px;
+  background: #b4283c;
+  box-shadow: 0 0 10px rgba(180, 40, 60, 0.7);
+  animation: loader-bar 1.1s ease-in-out infinite;
+}
+
+@keyframes loader-breathe {
+  0%, 100% {
+    opacity: 0.55;
+    filter: drop-shadow(0 0 6px rgba(180, 40, 60, 0.2));
+  }
+  50% {
+    opacity: 1;
+    filter: drop-shadow(0 0 16px rgba(180, 40, 60, 0.55));
+  }
+}
+
+@keyframes loader-sweep {
+  0% {
+    background-position: 120% 0;
+  }
+  100% {
+    background-position: -120% 0;
+  }
+}
+
+@keyframes loader-bar {
+  0% {
+    left: -40%;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lefcar-loader__logo img,
+  .lefcar-loader__logo::after,
+  .lefcar-loader__bar::after {
+    animation: none;
+  }
+}
+
 /* ── BOTÓN WHATSAPP FLOTANTE: estética de marca (vidrio oscuro + glow rojo) ── */
 .wa-float {
   background: rgba(12, 12, 14, 0.72);

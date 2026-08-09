@@ -4,6 +4,7 @@ import "./globals.css";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
+import PageLoader from "@/components/PageLoader";
 
 const archivo = Archivo({
   subsets: ["latin"],
@@ -38,6 +39,7 @@ export default function RootLayout({
   return (
     <html lang="es" className={`${archivo.variable} scroll-smooth`}>
       <body className="font-sans antialiased bg-white text-ink min-h-screen flex flex-col">
+        <PageLoader />
         <Nav />
         <main className="flex-1">{children}</main>
         <Footer />
