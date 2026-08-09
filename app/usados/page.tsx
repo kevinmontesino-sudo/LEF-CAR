@@ -6,7 +6,7 @@ import CatHead from "@/components/CatHead";
 export const metadata = {
   title: "Usados Seleccionados | LEF-CAR Automotores",
   description:
-    "Explorá nuestro catálogo de vehículos usados seleccionados. Calidad garantizada e inspeccionada.",
+    "Usados seleccionados en LEF-CAR, Viedma. Mirá el catálogo y consultanos por WhatsApp.",
 };
 
 export default function UsadosPage() {
@@ -18,8 +18,8 @@ export default function UsadosPage() {
     <main className="bg-white min-h-screen">
       <CatHead
         title="Usados Seleccionados"
-        subtitle="Unidades inspeccionadas con garantía LEF-CAR"
-        image="/hero/usados.png"
+        subtitle="Unidades a la vista en Tucumán 588, Viedma"
+        image="/hero/usados.jpg"
       />
       <CatalogoVehiculos vehiculos={vehiculosUsados} />
     </main>

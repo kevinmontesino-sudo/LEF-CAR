@@ -3,9 +3,9 @@
 import AccordionGallery from "./AccordionGallery";
 
 const items = [
-  { image: "/hero/0km.png", label: "0 KM", link: "/0km" },
-  { image: "/hero/usados.png", label: "USADOS", link: "/usados" },
-  { image: "/hero/marcas.png", label: "MARCAS", link: "/marcas" },
+  { image: "/hero/0km.jpg", label: "0 KM", link: "/0km" },
+  { image: "/hero/usados.jpg", label: "USADOS", link: "/usados" },
+  { image: "/hero/marcas.jpg", label: "MARCAS", link: "/marcas" },
 ];
 
 export default function Hero() {

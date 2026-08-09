@@ -1,14 +1,16 @@
 export const CONFIG = {
   nombreConcesionaria: "LEF-CAR",
-  whatsappNumber: "5491100000000", // Reemplazar por el número real en producción
-  telefono: "+54 11 4000-0000",
-  direccion: "Av. Ejemplo 1234, Buenos Aires",
+  whatsappNumber: "5492915709190",
+  telefono: "291 570-9190",
+  direccion: "Tucumán 588, Viedma, Río Negro",
+  instagram: "https://www.instagram.com/lefcar.srl/",
+  instagramHandle: "@lefcar.srl",
   horariosDetallados: [
     { dia: "Lunes a Viernes", horario: "09:00 - 19:00 hs" },
     { dia: "Sábados", horario: "09:00 - 13:00 hs" },
     { dia: "Domingos y Feriados", horario: "Cerrado" },
   ],
-  googleMapsUrl: "https://maps.google.com",
+  googleMapsUrl: "https://www.google.com/maps/search/?api=1&query=Tucum%C3%A1n+588%2C+Viedma%2C+R%C3%ADo+Negro",
   marcas: [
     { nombre: "Jeep", id: "jeep", slug: "jeep" },
     { nombre: "Renault", id: "renault", slug: "renault" },

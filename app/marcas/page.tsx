@@ -18,7 +18,7 @@ export default function MarcasIndexPage() {
       <CatHead
         title="Nuestras Marcas"
         subtitle="Explorá los modelos por cada fabricante"
-        image="/hero/marcas.png"
+        image="/hero/marcas.jpg"
       />
       
       <div className="max-w-[1200px] mx-auto px-6 py-12">

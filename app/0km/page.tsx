@@ -19,7 +19,7 @@ export default function CeroKmPage() {
       <CatHead
         title="Catálogo 0 KM"
         subtitle="Modelos nuevos con entrega inmediata"
-        image="/hero/0km.png"
+        image="/hero/0km.jpg"
       />
       <CatalogoVehiculos vehiculos={vehiculos0km} />
     </main>
