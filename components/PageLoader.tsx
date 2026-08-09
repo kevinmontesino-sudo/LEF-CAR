@@ -38,17 +38,14 @@ export default function PageLoader() {
       style={{ opacity: fading ? 0 : 1 }}
       aria-hidden="true"
     >
-      <div className="lefcar-loader__inner">
-        <span className="lefcar-loader__logo">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src="/logo/lef-car-mark-white.png"
-            alt=""
-            draggable={false}
-          />
-        </span>
-        <span className="lefcar-loader__bar" />
-      </div>
+      <span className="lefcar-loader__logo">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src="/logo/lef-car-mark-white.png"
+          alt=""
+          draggable={false}
+        />
+      </span>
     </div>
   );
 }

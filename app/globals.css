@@ -90,39 +90,32 @@ html {
   pointer-events: all;
 }
 
-.lefcar-loader__inner {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 22px;
-}
-
 .lefcar-loader__logo {
   position: relative;
   display: inline-block;
   line-height: 0;
 }
 
+/* Base: el logo apenas visible, como apagado */
 .lefcar-loader__logo img {
-  height: 26px;
+  height: 18px;
   width: auto;
   display: block;
-  /* respiración suave: se apaga y se prende de forma fluida */
-  animation: loader-breathe 1.6s ease-in-out infinite;
+  opacity: 0.22;
 }
 
-/* Destello que recorre el logo de izquierda a derecha, en loop */
-.lefcar-loader__logo::after {
+/* El logo se va LLENANDO de blanco de izquierda a derecha, con glow rojo.
+   Al completarse, se desvanece suave y vuelve a empezar. Loop fluido. */
+.lefcar-loader__logo::before {
   content: '';
   position: absolute;
   inset: 0;
   pointer-events: none;
   background: linear-gradient(
-    100deg,
-    transparent 32%,
-    rgba(255, 255, 255, 0.95) 48%,
-    rgba(255, 190, 198, 0.85) 52%,
-    transparent 68%
+    90deg,
+    #ffffff 0%,
+    #ffffff 42%,
+    rgba(255, 255, 255, 0) 58%
   );
   background-size: 240% 100%;
   -webkit-mask-image: url('/logo/lef-car-mark-white.png');
@@ -133,66 +126,37 @@ html {
   mask-repeat: no-repeat;
   -webkit-mask-position: center;
   mask-position: center;
-  animation: loader-sweep 1.4s ease-in-out infinite;
+  filter: drop-shadow(0 0 12px rgba(180, 40, 60, 0.5));
+  animation: loader-fill 1.9s cubic-bezier(0.45, 0, 0.25, 1) infinite;
 }
 
-/* Barrita de progreso finita en rojo de marca */
-.lefcar-loader__bar {
-  width: 120px;
-  height: 2px;
-  border-radius: 2px;
-  background: rgba(255, 255, 255, 0.08);
-  position: relative;
-  overflow: hidden;
-}
-
-.lefcar-loader__bar::after {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  height: 100%;
-  width: 40%;
-  border-radius: 2px;
-  background: #b4283c;
-  box-shadow: 0 0 10px rgba(180, 40, 60, 0.7);
-  animation: loader-bar 1.1s ease-in-out infinite;
-}
-
-@keyframes loader-breathe {
-  0%, 100% {
-    opacity: 0.55;
-    filter: drop-shadow(0 0 6px rgba(180, 40, 60, 0.2));
-  }
-  50% {
+@keyframes loader-fill {
+  0% {
+    background-position: 118% 0;
     opacity: 1;
-    filter: drop-shadow(0 0 16px rgba(180, 40, 60, 0.55));
   }
-}
-
-@keyframes loader-sweep {
-  0% {
-    background-position: 120% 0;
+  62% {
+    background-position: 0% 0;
+    opacity: 1;
   }
-  100% {
-    background-position: -120% 0;
-  }
-}
-
-@keyframes loader-bar {
-  0% {
-    left: -40%;
+  78% {
+    background-position: 0% 0;
+    opacity: 1;
   }
   100% {
-    left: 100%;
+    background-position: 0% 0;
+    opacity: 0;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .lefcar-loader__logo img,
-  .lefcar-loader__logo::after,
-  .lefcar-loader__bar::after {
+  .lefcar-loader__logo::before {
     animation: none;
+    opacity: 1;
+    background-position: 0% 0;
+  }
+  .lefcar-loader__logo img {
+    opacity: 0.9;
   }
 }
 
