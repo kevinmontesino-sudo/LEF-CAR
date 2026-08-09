@@ -13,10 +13,18 @@ const archivo = Archivo({
 });
 
 export const metadata: Metadata = {
-  title: "LEF-CAR",
+  title: "LEF-CAR — Concesionaria Multimarca",
   description: "Unidades 0 km y Usados seleccionados. Entrega inmediata.",
+  icons: {
+    icon: [
+      { url: "/favicon.png", type: "image/png" },
+      { url: "/logo/lef-car-mark.png", type: "image/png" },
+    ],
+    shortcut: "/favicon.png",
+    apple: "/logo/lef-car-mark.png",
+  },
   openGraph: {
-    title: "LEF-CAR",
+    title: "LEF-CAR — Concesionaria Multimarca",
     description: "Unidades 0 km y Usados seleccionados. Entrega inmediata.",
     images: ["/logo.png"],
   },
