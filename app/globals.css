@@ -1,0 +1,182 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: #1a1f24;
+  --muted: #6b7075;
+  --line: #e4e4e4;
+  --bg-alt: #f6f6f6;
+  --btn: #0c121c;
+  --btn-hover: #2a3442;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ── LOGO LEF-CAR: glow pulsante + destello periódico ── */
+.logo-shine {
+  position: relative;
+  display: inline-block;
+  line-height: 0;
+}
+
+.logo-shine img {
+  animation: logo-glow 4s ease-in-out infinite;
+}
+
+/* Destello de luz que recorre el logo cada 7s, enmascarado a la forma del PNG */
+.logo-shine::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    105deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.95) 48%,
+    rgba(255, 200, 205, 0.9) 52%,
+    transparent 70%
+  );
+  background-size: 260% 100%;
+  background-position: 130% 0;
+  -webkit-mask-image: url('/logo/lef-car-mark-white.png');
+  mask-image: url('/logo/lef-car-mark-white.png');
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  animation: logo-sweep 7s ease-in-out infinite;
+}
+
+@keyframes logo-glow {
+  0%, 100% {
+    filter: drop-shadow(0 0 8px rgba(180, 40, 60, 0.35));
+  }
+  50% {
+    filter: drop-shadow(0 0 16px rgba(180, 40, 60, 0.65));
+  }
+}
+
+@keyframes logo-sweep {
+  0%, 72% {
+    background-position: 130% 0;
+  }
+  88%, 100% {
+    background-position: -30% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-shine img,
+  .logo-shine::after {
+    animation: none;
+  }
+}
+
+/* ── BOTÓN WHATSAPP FLOTANTE: estética de marca (vidrio oscuro + glow rojo) ── */
+.wa-float {
+  background: rgba(12, 12, 14, 0.72);
+  backdrop-filter: blur(14px) saturate(160%);
+  -webkit-backdrop-filter: blur(14px) saturate(160%);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.12),
+    0 8px 28px rgba(0, 0, 0, 0.35);
+  animation: wa-glow 4s ease-in-out infinite;
+}
+
+.wa-float:hover {
+  animation-play-state: paused;
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.2),
+    0 0 24px rgba(180, 40, 60, 0.55),
+    0 8px 28px rgba(0, 0, 0, 0.35);
+}
+
+@keyframes wa-glow {
+  0%, 100% {
+    box-shadow:
+      inset 0 0 0 1px rgba(255, 255, 255, 0.12),
+      0 0 10px rgba(180, 40, 60, 0.25),
+      0 8px 28px rgba(0, 0, 0, 0.35);
+  }
+  50% {
+    box-shadow:
+      inset 0 0 0 1px rgba(255, 255, 255, 0.12),
+      0 0 22px rgba(180, 40, 60, 0.55),
+      0 8px 28px rgba(0, 0, 0, 0.35);
+  }
+}
+
+/* Chips de filtros: scroll horizontal sin barra visible (mobile) */
+.scrollbar-none {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+/* ── LOGOS DE MARCAS: monocromo elegante → color al hover ── */
+.brand-logo-img {
+  /* silueta blanca uniforme: todos los logos se ven parejos */
+  filter: brightness(0) invert(1);
+  opacity: 0.55;
+  transition: filter 0.35s ease, opacity 0.35s ease, transform 0.35s ease;
+}
+
+.group:hover .brand-logo-img {
+  /* al hover: color original del fabricante + leve realce */
+  filter: none;
+  opacity: 1;
+  transform: scale(1.06);
+}
+
+body {
+  color: var(--ink);
+  background: #ffffff;
+}
+
+/* Bullet decoration for specs */
+.spec-bullet::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: var(--ink);
+}
+
+@keyframes logoDraw {
+  0% {
+    stroke-dasharray: 400;
+    stroke-dashoffset: 400;
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  100% {
+    stroke-dasharray: 400;
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+}
+
+.animate-draw-logo {
+  stroke-dasharray: 400;
+  stroke-dashoffset: 400;
+  animation: logoDraw 2.4s cubic-bezier(0.65, 0, 0.35, 1) forwards;
+}
+
+.animate-draw-logo-delay {
+  stroke-dasharray: 400;
+  stroke-dashoffset: 400;
+  animation: logoDraw 2.4s cubic-bezier(0.65, 0, 0.35, 1) 0.4s forwards;
+}
+

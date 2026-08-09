@@ -1,0 +1,176 @@
+[
+  {
+    "id": "baic-bj30-hybrid-0km",
+    "marca": "BAIC",
+    "modelo": "BAIC BJ30 Hybrid",
+    "condicion": "0km",
+    "tagline": "El SUV híbrido de mayor tecnología, tracción inteligente y confort prémium.",
+    "specs": ["1.5 Turbo Híbrido 405 CV · 4WD", "0 km · Entrega inmediata"],
+    "anio": 2024,
+    "km": 0,
+    "imagenes": [
+      "/autos/baic-bj30-hybrid-0km/5.jpg",
+      "/autos/baic-bj30-hybrid-0km/1.jpg",
+      "/autos/baic-bj30-hybrid-0km/2.jpg",
+      "/autos/baic-bj30-hybrid-0km/3.jpg",
+      "/autos/baic-bj30-hybrid-0km/4.jpg",
+      "/autos/baic-bj30-hybrid-0km/6.jpg"
+    ]
+  },
+  {
+    "id": "chevrolet-silverado-0km",
+    "marca": "Chevrolet",
+    "modelo": "Chevrolet Silverado High Country",
+    "condicion": "0km",
+    "tagline": "Potencia V8 sin concesiones y lujo todoterreno de nivel superior.",
+    "specs": ["5.3 V8 360 CV · 4×4 Automática 10", "0 km · Entrega inmediata"],
+    "anio": 2024,
+    "km": 0,
+    "imagenes": [
+      "/autos/chevrolet-silverado-0km/5.jpg",
+      "/autos/chevrolet-silverado-0km/1.jpg",
+      "/autos/chevrolet-silverado-0km/2.jpg",
+      "/autos/chevrolet-silverado-0km/3.jpg",
+      "/autos/chevrolet-silverado-0km/4.jpg",
+      "/autos/chevrolet-silverado-0km/6.jpg",
+      "/autos/chevrolet-silverado-0km/7.jpg",
+      "/autos/chevrolet-silverado-0km/8.jpg"
+    ]
+  },
+  {
+    "id": "vw-saveiro-0km",
+    "marca": "Volkswagen",
+    "modelo": "VW Saveiro Extreme",
+    "condicion": "0km",
+    "tagline": "Versatilidad, robustez y el mejor diseño para el trabajo y la aventura.",
+    "specs": ["1.6 MSI 110 CV · Manual 5", "0 km · Entrega inmediata"],
+    "anio": 2024,
+    "km": 0,
+    "imagenes": [
+      "/autos/vw-saveiro-0km/5.jpg",
+      "/autos/vw-saveiro-0km/1.jpg",
+      "/autos/vw-saveiro-0km/2.jpg",
+      "/autos/vw-saveiro-0km/3.jpg",
+      "/autos/vw-saveiro-0km/4.jpg",
+      "/autos/vw-saveiro-0km/6.jpg",
+      "/autos/vw-saveiro-0km/7.jpg"
+    ]
+  },
+  {
+    "id": "renault-oroch-0km",
+    "marca": "Renault",
+    "modelo": "Renault Oroch Outsider 4WD",
+    "condicion": "0km",
+    "tagline": "La pick-up compacta que combina la fuerza de una 4x4 con el confort de un SUV.",
+    "specs": ["1.3 TCe Turbo 163 CV · 4WD", "0 km · Entrega inmediata"],
+    "anio": 2024,
+    "km": 0,
+    "imagenes": [
+      "/autos/renault-oroch-0km/5.jpg",
+      "/autos/renault-oroch-0km/1.jpg",
+      "/autos/renault-oroch-0km/2.jpg",
+      "/autos/renault-oroch-0km/3.jpg",
+      "/autos/renault-oroch-0km/4.jpg",
+      "/autos/renault-oroch-0km/6.jpg",
+      "/autos/renault-oroch-0km/7.jpg",
+      "/autos/renault-oroch-0km/8.jpg"
+    ]
+  },
+  {
+    "id": "nissan-kicks-0km",
+    "marca": "Nissan",
+    "modelo": "Nissan Kicks Exclusive",
+    "condicion": "0km",
+    "tagline": "Actitud urbana, sonido BOSE® y tecnología Nissan Intelligent Mobility.",
+    "specs": ["1.6 HR16DE 120 CV · Xtronic CVT", "0 km · Entrega inmediata"],
+    "anio": 2024,
+    "km": 0,
+    "imagenes": [
+      "/autos/nissan-kicks-0km/6.jpg",
+      "/autos/nissan-kicks-0km/1.jpg",
+      "/autos/nissan-kicks-0km/2.jpg",
+      "/autos/nissan-kicks-0km/3.jpg",
+      "/autos/nissan-kicks-0km/4.jpg",
+      "/autos/nissan-kicks-0km/5.jpg",
+      "/autos/nissan-kicks-0km/7.jpg",
+      "/autos/nissan-kicks-0km/8.jpg"
+    ]
+  },
+  {
+    "id": "ford-ecosport-2018-usado",
+    "marca": "Ford",
+    "modelo": "Ford EcoSport SE 1.5",
+    "condicion": "usado",
+    "tagline": "Confort de marcha, posición de manejo elevada y conectividad SYNC.",
+    "specs": ["1.5 Dragon 123 CV · Manual 5", "2018 · 68.000 km"],
+    "anio": 2018,
+    "km": 68000,
+    "imagenes": [
+      "/autos/ford-ecosport-2018-usado/5.jpg",
+      "/autos/ford-ecosport-2018-usado/1.jpg",
+      "/autos/ford-ecosport-2018-usado/2.jpg",
+      "/autos/ford-ecosport-2018-usado/3.jpg",
+      "/autos/ford-ecosport-2018-usado/4.jpg",
+      "/autos/ford-ecosport-2018-usado/6.jpg",
+      "/autos/ford-ecosport-2018-usado/7.jpg"
+    ]
+  },
+  {
+    "id": "vw-fox-2019-usado",
+    "marca": "Volkswagen",
+    "modelo": "VW Fox Connect 1.6",
+    "condicion": "usado",
+    "tagline": "Espacio interior versátil, techo solar y excelente maniobrabilidad urbana.",
+    "specs": ["1.6 8V 101 CV · Manual 5", "2019 · 52.000 km"],
+    "anio": 2019,
+    "km": 52000,
+    "imagenes": [
+      "/autos/vw-fox-2019-usado/5.jpg",
+      "/autos/vw-fox-2019-usado/1.jpg",
+      "/autos/vw-fox-2019-usado/2.jpg",
+      "/autos/vw-fox-2019-usado/3.jpg",
+      "/autos/vw-fox-2019-usado/4.jpg",
+      "/autos/vw-fox-2019-usado/6.jpg",
+      "/autos/vw-fox-2019-usado/7.jpg"
+    ]
+  },
+  {
+    "id": "renault-sandero-2021-usado",
+    "marca": "Renault",
+    "modelo": "Renault Sandero Stepway",
+    "condicion": "usado",
+    "tagline": "Estilo aventurero, despeje elevado y gran capacidad de baúl.",
+    "specs": ["1.6 HR16 115 CV · Manual 5", "2021 · 44.000 km"],
+    "anio": 2021,
+    "km": 44000,
+    "imagenes": [
+      "/autos/renault-sandero-2021-usado/5.jpg",
+      "/autos/renault-sandero-2021-usado/1.jpg",
+      "/autos/renault-sandero-2021-usado/2.jpg",
+      "/autos/renault-sandero-2021-usado/3.jpg",
+      "/autos/renault-sandero-2021-usado/4.jpg",
+      "/autos/renault-sandero-2021-usado/6.jpg",
+      "/autos/renault-sandero-2021-usado/7.jpg"
+    ]
+  },
+  {
+    "id": "chevrolet-onix-lt-2022-usado",
+    "marca": "Chevrolet",
+    "modelo": "Chevrolet Onix LT",
+    "condicion": "usado",
+    "tagline": "Conectividad OnStar, pantalla MyLink y bajísimo consumo diario.",
+    "specs": ["1.2 90 CV · Manual 5", "2022 · 38.000 km"],
+    "anio": 2022,
+    "km": 38000,
+    "imagenes": [
+      "/autos/chevrolet-onix-lt-2022-usado/6.jpg",
+      "/autos/chevrolet-onix-lt-2022-usado/1.jpg",
+      "/autos/chevrolet-onix-lt-2022-usado/2.jpg",
+      "/autos/chevrolet-onix-lt-2022-usado/3.jpg",
+      "/autos/chevrolet-onix-lt-2022-usado/4.jpg",
+      "/autos/chevrolet-onix-lt-2022-usado/5.jpg",
+      "/autos/chevrolet-onix-lt-2022-usado/7.jpg",
+      "/autos/chevrolet-onix-lt-2022-usado/8.jpg"
+    ]
+  }
+]
